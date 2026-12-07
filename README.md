@@ -10,7 +10,7 @@ This is where I build in public: practitioner tools and references for securing 
 | --- | --- |
 | [Agentic-Healthcare-HIPAA](https://github.com/mikhaelf/Agentic-Healthcare-HIPAA) | HIPAA Security Rule × agentic AI control gap mapping. 16 HIPAA standards mapped to the OWASP Top 10 for Agentic Applications, 11 gaps rated (3 critical), 9 recommended safeguards, with 2024 NPRM impact analysis. |
 | [cyclyst](https://github.com/mikhaelf/cyclyst) | Self-hosted CE/CPE tracker for people holding multiple certifications. MCP connectors and a browser agent automate the busywork; every write is gated on human approval. Threat-modeled, 172 automated tests. |
-| [secleader-eval](https://github.com/mikhaelf/secleader-eval) | Claude and Cursor skill that scores a company or job posting for senior leaders across trajectory, team maturity, compensation, culture and regulated-industry fit. |
+| [secleader-eval](https://github.com/mikhaelf/secleader-eval) | Claude, Cursor and Antigravity skill that scores a company or job posting for senior leaders across trajectory, team maturity, compensation, culture and regulated-industry fit. |
 
 ## Focus areas
 
