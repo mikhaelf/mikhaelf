@@ -2,7 +2,7 @@
 
 Product security, AI security and privacy executive with 20+ years across health tech, finance and consumer technology. Most recently Director, Product Security & Privacy Engineering (ISSO) at Verily (Alphabet). Design partner to ArmorIQ on agentic AI runtime security.
 
-This is where I build in public: practitioner tools and references for securing agentic AI, especially where it touches regulated data. I build hands-on with Claude Code and more recently AntiGravity, and every agent I ship runs behind human-in-the-loop controls.
+This is where I build in public: practitioner tools and references for securing agentic AI, especially where it touches regulated data. I build hands-on with Claude Code and more recently Antigravity, and every agent I ship runs behind human-in-the-loop controls.
 
 ## Projects
 
